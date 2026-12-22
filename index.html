@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script1.js" defer></script>
+  </head>
+  <body class=" p-22 flex justify-center ">
+  
+  <div class="  bg-[#F4FBFF] flex flex-col    p-12 rounded-[10px] w-[500px] ">
+         <div class="flex flex-col   gap-4">
+
+                <p class="border rounded-full px-4 py-1 text-[#0578B7] bg-[#D9F1FD] border-[#D9F1FD] text-center  ">Shopping List</p> 
+       
+                <label class="" for="input">Your shopping list</label>
+              <div class="flex gap-3">
+
+              <input  id="input" type="text" name="shop"  placeholder="insert your shopping list"  class="  border-2 border-[#0578B7] bg-[#F4FBFF] rounded-xl p-4 w-60">
+             <button id="addBtn" class="text-[#0578B7] border-2 border-[#0578B7]  rounded-xl py-1 px-6 hover:scale-95 cursor-pointer " ></i>Add</button>
+             </div>
+
+             <label for="ShowBtn">Search in list</label>
+             <input type="text" name="filter" id="ShowBtn" placeholder="search in your shopping list" class="  border-2 border-[#0578B7] bg-[#F4FBFF] rounded-xl p-4 w-60">
+          
+              <ul id="listItem">
+          
+                    </ul>
+
+          </div>
+          <p id="counter" class="bg-purple-200 rounded-[12px] px-5 mt-6" ></p>
+
+    </div>
+    
+  </body>
+</html>
